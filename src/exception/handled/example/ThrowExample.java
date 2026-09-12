@@ -12,5 +12,6 @@ public class ThrowExample {
         } catch (Exception e) {
             System.out.println("Exception occurred : "+e.getMessage()+"---"+e.getClass());
         }
+        //add dummy lines
     }
 }

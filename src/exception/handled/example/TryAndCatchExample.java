@@ -5,6 +5,7 @@ public class TryAndCatchExample {
         int a=10;
         int b=0;
         int res=0;
+        //add dummy lines
         try{
             System.out.println("inside try block before division operation occurs");
             res=a/b;

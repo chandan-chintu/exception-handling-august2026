@@ -6,6 +6,7 @@ public class ThrowsExample {
         if(a==10){
             throw new ArithmeticException("a is 10, it is unchecked exception");
         }
+        //add dummy lines
         if(a==20){
             throw new InterruptedException("a is 20, it is checked exception");
         }

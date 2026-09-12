@@ -15,5 +15,6 @@ public class MultipleCatchExample {
         } catch(NullPointerException e){
             System.out.println("Exception occurred : "+e.getMessage()+"----"+e.getClass());
         }
+        //add dummy lines
     }
 }
